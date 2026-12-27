@@ -1,0 +1,1944 @@
+{
+ "schema": 1,
+ "version": 3,
+ "updated": "2026-12-27",
+ "about": "Star scores for Phone Report. Each section is scored from measurements taken on the phone itself, using the bands below. Processor stars come from the chip's published AnTuTu 11 score compared with the fastest chip on the list.",
+ "soc": {
+  "topScore": 5228014,
+  "topScoreLabel": "Xiaomi Xring O3",
+  "bands": [
+   {
+    "ratio": 0.8,
+    "score": 5.0
+   },
+   {
+    "ratio": 0.6,
+    "score": 4.5
+   },
+   {
+    "ratio": 0.45,
+    "score": 4.0
+   },
+   {
+    "ratio": 0.33,
+    "score": 3.5
+   },
+   {
+    "ratio": 0.24,
+    "score": 3.0
+   },
+   {
+    "ratio": 0.17,
+    "score": 2.5
+   },
+   {
+    "ratio": 0.12,
+    "score": 2.0
+   },
+   {
+    "ratio": 0.08,
+    "score": 1.5
+   },
+   {
+    "ratio": 0.05,
+    "score": 1.0
+   },
+   {
+    "ratio": 0.0,
+    "score": 0.5
+   }
+  ],
+  "fallback": {
+   "score": 2.5
+  },
+  "chips": [
+   {
+    "label": "Xring O3",
+    "names": [
+     "xring o3",
+     "xr o3"
+    ],
+    "antutu": 5228014
+   },
+   {
+    "label": "Snapdragon 8 Elite Extreme Gen 6",
+    "names": [
+     "snapdragon 8 elite extreme gen 6",
+     "sm8950"
+    ],
+    "antutu": 5195978
+   },
+   {
+    "label": "Snapdragon 8 Elite Gen 6",
+    "names": [
+     "snapdragon 8 elite gen 6",
+     "sm8850"
+    ],
+    "antutu": 4888150
+   },
+   {
+    "label": "Dimensity 9600 Pro",
+    "names": [
+     "dimensity 9600 pro",
+     "mt6997"
+    ],
+    "antutu": 4838033
+   },
+   {
+    "label": "Exynos 2700",
+    "names": [
+     "exynos 2700",
+     "s5e9975"
+    ],
+    "antutu": 4317498
+   },
+   {
+    "label": "Snapdragon 8 Elite Gen 5",
+    "names": [
+     "snapdragon 8 elite gen 5",
+     "snapdragon 8 elite gen5"
+    ],
+    "antutu": 3950082
+   },
+   {
+    "label": "Dimensity 9600M",
+    "names": [
+     "dimensity 9600m"
+    ],
+    "antutu": 3597507
+   },
+   {
+    "label": "Dimensity 9500M",
+    "names": [
+     "dimensity 9500m"
+    ],
+    "antutu": 3579952
+   },
+   {
+    "label": "Dimensity 9500",
+    "names": [
+     "dimensity 9500",
+     "mt6995"
+    ],
+    "antutu": 3485039
+   },
+   {
+    "label": "Xring O1",
+    "names": [
+     "xring o1",
+     "xr o1"
+    ],
+    "antutu": 2998904
+   },
+   {
+    "label": "Dimensity 9400 Plus",
+    "names": [
+     "dimensity 9400 plus",
+     "dimensity 9400+"
+    ],
+    "antutu": 2876004
+   },
+   {
+    "label": "Dimensity 9400",
+    "names": [
+     "dimensity 9400",
+     "mt6991"
+    ],
+    "antutu": 2820364
+   },
+   {
+    "label": "Dimensity 9400e",
+    "names": [
+     "dimensity 9400e"
+    ],
+    "antutu": 2502910
+   },
+   {
+    "label": "Dimensity 9300 Plus",
+    "names": [
+     "dimensity 9300 plus",
+     "dimensity 9300+"
+    ],
+    "antutu": 2351914
+   },
+   {
+    "label": "Dimensity 9300",
+    "names": [
+     "dimensity 9300",
+     "mt6989"
+    ],
+    "antutu": 2415558
+   },
+   {
+    "label": "Snapdragon 8 Gen 3",
+    "names": [
+     "snapdragon 8 gen 3",
+     "sm8650"
+    ],
+    "antutu": 2342433
+   },
+   {
+    "label": "Snapdragon 8s Gen 4",
+    "names": [
+     "snapdragon 8s gen 4",
+     "sm8735"
+    ],
+    "antutu": 2309488
+   },
+   {
+    "label": "Exynos 2500",
+    "names": [
+     "exynos 2500",
+     "s5e9955"
+    ],
+    "antutu": 2289696
+   },
+   {
+    "label": "Exynos 2400",
+    "names": [
+     "exynos 2400",
+     "s5e9945"
+    ],
+    "antutu": 2042044
+   },
+   {
+    "label": "Exynos 2400e",
+    "names": [
+     "exynos 2400e"
+    ],
+    "antutu": 1971406
+   },
+   {
+    "label": "Dimensity 8450",
+    "names": [
+     "dimensity 8450"
+    ],
+    "antutu": 2016572
+   },
+   {
+    "label": "Dimensity 8400",
+    "names": [
+     "dimensity 8400"
+    ],
+    "antutu": 1940768
+   },
+   {
+    "label": "Kirin 9050 Pro",
+    "names": [
+     "kirin 9050 pro"
+    ],
+    "antutu": 1902468
+   },
+   {
+    "label": "Kirin 9035",
+    "names": [
+     "kirin 9035"
+    ],
+    "antutu": 1811490
+   },
+   {
+    "label": "Dimensity 9200 Plus",
+    "names": [
+     "dimensity 9200 plus",
+     "dimensity 9200+"
+    ],
+    "antutu": 1811490
+   },
+   {
+    "label": "Snapdragon 8s Gen 3",
+    "names": [
+     "snapdragon 8s gen 3",
+     "sm8635"
+    ],
+    "antutu": 1801694
+   },
+   {
+    "label": "Dimensity 9200",
+    "names": [
+     "dimensity 9200",
+     "mt6985"
+    ],
+    "antutu": 1755232
+   },
+   {
+    "label": "Snapdragon 8 Gen 2",
+    "names": [
+     "snapdragon 8 gen 2",
+     "sm8550"
+    ],
+    "antutu": 1754213
+   },
+   {
+    "label": "Snapdragon 7 Plus Gen 3",
+    "names": [
+     "snapdragon 7+ gen 3",
+     "snapdragon 7 plus gen 3",
+     "sm7675"
+    ],
+    "antutu": 1660394
+   },
+   {
+    "label": "Tensor G4",
+    "names": [
+     "tensor g4"
+    ],
+    "antutu": 1499601
+   },
+   {
+    "label": "Dimensity 9000",
+    "names": [
+     "dimensity 9000",
+     "mt6983"
+    ],
+    "antutu": 1484077
+   },
+   {
+    "label": "Exynos 2200",
+    "names": [
+     "exynos 2200",
+     "s5e9925"
+    ],
+    "antutu": 1434169
+   },
+   {
+    "label": "Snapdragon 8 Plus Gen 1",
+    "names": [
+     "snapdragon 8+ gen 1",
+     "snapdragon 8 plus gen 1",
+     "sm8475"
+    ],
+    "antutu": 1425446
+   },
+   {
+    "label": "Tensor G3",
+    "names": [
+     "tensor g3"
+    ],
+    "antutu": 1409016
+   },
+   {
+    "label": "Kirin 9020",
+    "names": [
+     "kirin 9020"
+    ],
+    "antutu": 1383793
+   },
+   {
+    "label": "Kirin 9025",
+    "names": [
+     "kirin 9025"
+    ],
+    "antutu": 1325732
+   },
+   {
+    "label": "Snapdragon 7 Plus Gen 2",
+    "names": [
+     "snapdragon 7+ gen 2",
+     "snapdragon 7 plus gen 2",
+     "sm7475"
+    ],
+    "antutu": 1306452
+   },
+   {
+    "label": "Snapdragon 8 Gen 1",
+    "names": [
+     "snapdragon 8 gen 1",
+     "sm8450"
+    ],
+    "antutu": 1290942
+   },
+   {
+    "label": "Dimensity 8200",
+    "names": [
+     "dimensity 8200",
+     "mt6896"
+    ],
+    "antutu": 1221748
+   },
+   {
+    "label": "Snapdragon 888 Plus",
+    "names": [
+     "snapdragon 888+",
+     "snapdragon 888 plus",
+     "sm8350-ac"
+    ],
+    "antutu": 1208784
+   },
+   {
+    "label": "Kirin 9010",
+    "names": [
+     "kirin 9010"
+    ],
+    "antutu": 1177196
+   },
+   {
+    "label": "Snapdragon 888",
+    "names": [
+     "snapdragon 888",
+     "sm8350"
+    ],
+    "antutu": 1119714
+   },
+   {
+    "label": "Dimensity 8100",
+    "names": [
+     "dimensity 8100",
+     "mt6895"
+    ],
+    "antutu": 1089139
+   },
+   {
+    "label": "Kirin 9000",
+    "names": [
+     "kirin 9000"
+    ],
+    "antutu": 1079281
+   },
+   {
+    "label": "Kirin 9000S",
+    "names": [
+     "kirin 9000s"
+    ],
+    "antutu": 1062256
+   },
+   {
+    "label": "Exynos 2100",
+    "names": [
+     "exynos 2100",
+     "s5e9840"
+    ],
+    "antutu": 1049711
+   },
+   {
+    "label": "Google Tensor",
+    "names": [
+     "tensor",
+     "gs101"
+    ],
+    "antutu": 1015493
+   },
+   {
+    "label": "Snapdragon 870",
+    "names": [
+     "snapdragon 870",
+     "sm8250-ac"
+    ],
+    "antutu": 1010069
+   },
+   {
+    "label": "Snapdragon 8 Elite",
+    "names": [
+     "snapdragon 8 elite",
+     "sm8750"
+    ],
+    "score": 4.0
+   },
+   {
+    "label": "Snapdragon 865 Plus",
+    "names": [
+     "snapdragon 865+",
+     "snapdragon 865 plus",
+     "sm8250-ab"
+    ],
+    "score": 2.2
+   },
+   {
+    "label": "Snapdragon 865",
+    "names": [
+     "snapdragon 865",
+     "sm8250"
+    ],
+    "score": 2.0
+   },
+   {
+    "label": "Snapdragon 855 Plus",
+    "names": [
+     "snapdragon 855+",
+     "snapdragon 855 plus",
+     "sm8150-ac"
+    ],
+    "score": 1.8
+   },
+   {
+    "label": "Snapdragon 855",
+    "names": [
+     "snapdragon 855",
+     "sm8150"
+    ],
+    "score": 1.7
+   },
+   {
+    "label": "Snapdragon 7 Gen 3",
+    "names": [
+     "snapdragon 7 gen 3",
+     "sm7550"
+    ],
+    "score": 2.0
+   },
+   {
+    "label": "Snapdragon 7s Gen 2",
+    "names": [
+     "snapdragon 7s gen 2",
+     "sm7435"
+    ],
+    "score": 1.6
+   },
+   {
+    "label": "Snapdragon 7 Gen 1",
+    "names": [
+     "snapdragon 7 gen 1",
+     "sm7450"
+    ],
+    "score": 1.6
+   },
+   {
+    "label": "Snapdragon 778G Plus",
+    "names": [
+     "snapdragon 778g+",
+     "snapdragon 778g plus"
+    ],
+    "score": 2.0
+   },
+   {
+    "label": "Snapdragon 778G",
+    "names": [
+     "snapdragon 778g",
+     "sm7325"
+    ],
+    "score": 1.9
+   },
+   {
+    "label": "Snapdragon 780G",
+    "names": [
+     "snapdragon 780g",
+     "sm7350"
+    ],
+    "score": 2.0
+   },
+   {
+    "label": "Snapdragon 765G",
+    "names": [
+     "snapdragon 765g",
+     "sm7250"
+    ],
+    "score": 1.5
+   },
+   {
+    "label": "Snapdragon 750G",
+    "names": [
+     "snapdragon 750g",
+     "sm7225"
+    ],
+    "score": 1.4
+   },
+   {
+    "label": "Snapdragon 732G",
+    "names": [
+     "snapdragon 732g",
+     "sm7150-ac"
+    ],
+    "score": 1.1
+   },
+   {
+    "label": "Snapdragon 730G",
+    "names": [
+     "snapdragon 730g"
+    ],
+    "score": 1.1
+   },
+   {
+    "label": "Snapdragon 720G",
+    "names": [
+     "snapdragon 720g",
+     "sm7125"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Snapdragon 695",
+    "names": [
+     "snapdragon 695",
+     "sm6375"
+    ],
+    "score": 1.5
+   },
+   {
+    "label": "Snapdragon 6 Gen 1",
+    "names": [
+     "snapdragon 6 gen 1",
+     "sm6450"
+    ],
+    "score": 1.3
+   },
+   {
+    "label": "Snapdragon 690",
+    "names": [
+     "snapdragon 690",
+     "sm6350"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Snapdragon 685",
+    "names": [
+     "snapdragon 685"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Snapdragon 680",
+    "names": [
+     "snapdragon 680",
+     "sm6225"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Snapdragon 665",
+    "names": [
+     "snapdragon 665",
+     "sm6125"
+    ],
+    "score": 0.8
+   },
+   {
+    "label": "Snapdragon 662",
+    "names": [
+     "snapdragon 662",
+     "sm6115"
+    ],
+    "score": 0.8
+   },
+   {
+    "label": "Snapdragon 480 Plus",
+    "names": [
+     "snapdragon 480+",
+     "snapdragon 480 plus"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Snapdragon 480",
+    "names": [
+     "snapdragon 480",
+     "sm4350"
+    ],
+    "score": 0.9
+   },
+   {
+    "label": "Snapdragon 460",
+    "names": [
+     "snapdragon 460",
+     "sm4250"
+    ],
+    "score": 0.6
+   },
+   {
+    "label": "Dimensity 1200",
+    "names": [
+     "dimensity 1200",
+     "mt6893"
+    ],
+    "score": 2.0
+   },
+   {
+    "label": "Dimensity 1100",
+    "names": [
+     "dimensity 1100",
+     "mt6891"
+    ],
+    "score": 1.8
+   },
+   {
+    "label": "Dimensity 1080",
+    "names": [
+     "dimensity 1080",
+     "mt6855"
+    ],
+    "score": 1.8
+   },
+   {
+    "label": "Dimensity 1000 Plus",
+    "names": [
+     "dimensity 1000+",
+     "dimensity 1000 plus",
+     "mt6889"
+    ],
+    "score": 1.6
+   },
+   {
+    "label": "Dimensity 930",
+    "names": [
+     "dimensity 930"
+    ],
+    "score": 1.5
+   },
+   {
+    "label": "Dimensity 920",
+    "names": [
+     "dimensity 920"
+    ],
+    "score": 1.5
+   },
+   {
+    "label": "Dimensity 900",
+    "names": [
+     "dimensity 900",
+     "mt6877"
+    ],
+    "score": 1.4
+   },
+   {
+    "label": "Dimensity 8300",
+    "names": [
+     "dimensity 8300"
+    ],
+    "score": 2.2
+   },
+   {
+    "label": "Dimensity 810",
+    "names": [
+     "dimensity 810"
+    ],
+    "score": 1.2
+   },
+   {
+    "label": "Dimensity 800U",
+    "names": [
+     "dimensity 800u",
+     "mt6853"
+    ],
+    "score": 1.2
+   },
+   {
+    "label": "Dimensity 800",
+    "names": [
+     "dimensity 800",
+     "mt6873"
+    ],
+    "score": 1.1
+   },
+   {
+    "label": "Dimensity 7300",
+    "names": [
+     "dimensity 7300"
+    ],
+    "score": 1.8
+   },
+   {
+    "label": "Dimensity 7200",
+    "names": [
+     "dimensity 7200"
+    ],
+    "score": 1.8
+   },
+   {
+    "label": "Dimensity 720",
+    "names": [
+     "dimensity 720"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Dimensity 7050",
+    "names": [
+     "dimensity 7050",
+     "mt6879"
+    ],
+    "score": 1.4
+   },
+   {
+    "label": "Dimensity 7020",
+    "names": [
+     "dimensity 7020",
+     "mt6835"
+    ],
+    "score": 1.2
+   },
+   {
+    "label": "Dimensity 700",
+    "names": [
+     "dimensity 700",
+     "mt6833"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Dimensity 6300",
+    "names": [
+     "dimensity 6300"
+    ],
+    "score": 1.1
+   },
+   {
+    "label": "Dimensity 6100 Plus",
+    "names": [
+     "dimensity 6100+"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Helio G99",
+    "names": [
+     "helio g99",
+     "mt6789"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Helio G96",
+    "names": [
+     "helio g96",
+     "mt6781"
+    ],
+    "score": 0.9
+   },
+   {
+    "label": "Helio G88",
+    "names": [
+     "helio g88",
+     "mt6769z"
+    ],
+    "score": 0.7
+   },
+   {
+    "label": "Helio G85",
+    "names": [
+     "helio g85",
+     "mt6769"
+    ],
+    "score": 0.6
+   },
+   {
+    "label": "Helio G80",
+    "names": [
+     "helio g80",
+     "mt6769v"
+    ],
+    "score": 0.6
+   },
+   {
+    "label": "Helio G70",
+    "names": [
+     "helio g70",
+     "mt6768"
+    ],
+    "score": 0.6
+   },
+   {
+    "label": "Helio G35",
+    "names": [
+     "helio g35",
+     "mt6765"
+    ],
+    "score": 0.4
+   },
+   {
+    "label": "Helio P35",
+    "names": [
+     "helio p35"
+    ],
+    "score": 0.4
+   },
+   {
+    "label": "Exynos 1480",
+    "names": [
+     "exynos 1480",
+     "s5e8845"
+    ],
+    "score": 1.6
+   },
+   {
+    "label": "Exynos 1380",
+    "names": [
+     "exynos 1380",
+     "s5e8835"
+    ],
+    "score": 1.5
+   },
+   {
+    "label": "Exynos 1330",
+    "names": [
+     "exynos 1330"
+    ],
+    "score": 1.1
+   },
+   {
+    "label": "Exynos 1280",
+    "names": [
+     "exynos 1280",
+     "s5e8825"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Exynos 990",
+    "names": [
+     "exynos 990",
+     "s5e9830"
+    ],
+    "score": 1.5
+   },
+   {
+    "label": "Exynos 850",
+    "names": [
+     "exynos 850"
+    ],
+    "score": 0.5
+   },
+   {
+    "label": "Tensor G2",
+    "names": [
+     "tensor g2",
+     "gs201"
+    ],
+    "score": 2.2
+   },
+   {
+    "label": "Tensor G5",
+    "names": [
+     "tensor g5"
+    ],
+    "score": 3.0
+   },
+   {
+    "label": "Kirin 990",
+    "names": [
+     "kirin 990"
+    ],
+    "score": 1.3
+   },
+   {
+    "label": "Kirin 985",
+    "names": [
+     "kirin 985"
+    ],
+    "score": 1.2
+   },
+   {
+    "label": "Kirin 820",
+    "names": [
+     "kirin 820"
+    ],
+    "score": 1.1
+   },
+   {
+    "label": "Kirin 810",
+    "names": [
+     "kirin 810"
+    ],
+    "score": 0.8
+   },
+   {
+    "label": "Kirin 710",
+    "names": [
+     "kirin 710"
+    ],
+    "score": 0.4
+   },
+   {
+    "label": "Unisoc T820",
+    "names": [
+     "unisoc t820",
+     "ums9620"
+    ],
+    "score": 1.3
+   },
+   {
+    "label": "Unisoc T760",
+    "names": [
+     "unisoc t760"
+    ],
+    "score": 1.0
+   },
+   {
+    "label": "Unisoc T616",
+    "names": [
+     "unisoc t616"
+    ],
+    "score": 0.5
+   },
+   {
+    "label": "Unisoc T612",
+    "names": [
+     "unisoc t612"
+    ],
+    "score": 0.4
+   },
+   {
+    "label": "Unisoc T606",
+    "names": [
+     "unisoc t606"
+    ],
+    "score": 0.4
+   }
+  ]
+ },
+ "sections": {
+  "processor": {
+   "rules": [
+    {
+     "metric": "soc",
+     "weight": 1
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.8,
+     "text": "One of the fastest phone processors you can buy right now."
+    },
+    {
+     "min": 4.2,
+     "text": "A top-class processor. Nothing on a phone slows it down."
+    },
+    {
+     "min": 3.8,
+     "text": "A fast processor that handles everything most people do."
+    },
+    {
+     "min": 3.2,
+     "text": "A good processor. It was near the top when it launched and still feels quick."
+    },
+    {
+     "min": 2.6,
+     "text": "A middle-of-the-road processor. Fine for daily use, slower in heavy games."
+    },
+    {
+     "min": 2.0,
+     "text": "An older or budget processor. Everyday apps are fine, big games will struggle."
+    },
+    {
+     "min": 1.0,
+     "text": "A slow processor by today's standards. Expect waiting in demanding apps."
+    },
+    {
+     "min": 0.0,
+     "text": "A very weak processor, well behind current phones."
+    }
+   ]
+  },
+  "graphics": {
+   "rules": [
+    {
+     "metric": "gles",
+     "weight": 2,
+     "better": "high",
+     "bands": [
+      {
+       "min": 3.2,
+       "score": 4.6
+      },
+      {
+       "min": 3.1,
+       "score": 4.2
+      },
+      {
+       "min": 3.0,
+       "score": 3.8
+      },
+      {
+       "min": 2.0,
+       "score": 2.2
+      },
+      {
+       "min": 0.0,
+       "score": 1.0
+      }
+     ]
+    },
+    {
+     "metric": "vulkan",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 1,
+       "score": 4.5
+      },
+      {
+       "min": 0,
+       "score": 2.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.2,
+     "text": "Strong graphics. Modern games run smoothly at high settings."
+    },
+    {
+     "min": 3.5,
+     "text": "Good graphics for games, though not the very best."
+    },
+    {
+     "min": 2.8,
+     "text": "Enough graphics power for everyday apps and simple games."
+    },
+    {
+     "min": 1.5,
+     "text": "Weak graphics. 3D games will look basic or run slowly."
+    },
+    {
+     "min": 0.0,
+     "text": "Very limited graphics."
+    }
+   ]
+  },
+  "memory": {
+   "rules": [
+    {
+     "metric": "ram_gb",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 16,
+       "score": 5.0
+      },
+      {
+       "min": 12,
+       "score": 4.5
+      },
+      {
+       "min": 8,
+       "score": 4.0
+      },
+      {
+       "min": 6,
+       "score": 3.4
+      },
+      {
+       "min": 4,
+       "score": 2.8
+      },
+      {
+       "min": 3,
+       "score": 2.0
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "Plenty of memory. Many apps stay open in the background without reloading."
+    },
+    {
+     "min": 3.8,
+     "text": "Comfortable memory for everyday use."
+    },
+    {
+     "min": 3.2,
+     "text": "Enough memory for normal use, but heavy multitasking will reload apps."
+    },
+    {
+     "min": 2.2,
+     "text": "Limited memory. Apps reload often when you switch between them."
+    },
+    {
+     "min": 0.0,
+     "text": "Very little memory. Expect apps to reload constantly."
+    }
+   ]
+  },
+  "storage": {
+   "rules": [
+    {
+     "metric": "storage_gb",
+     "weight": 2,
+     "better": "high",
+     "bands": [
+      {
+       "min": 512,
+       "score": 5.0
+      },
+      {
+       "min": 256,
+       "score": 4.5
+      },
+      {
+       "min": 128,
+       "score": 4.0
+      },
+      {
+       "min": 64,
+       "score": 3.0
+      },
+      {
+       "min": 32,
+       "score": 2.0
+      },
+      {
+       "min": 16,
+       "score": 1.0
+      },
+      {
+       "min": 0,
+       "score": 0.5
+      }
+     ]
+    },
+    {
+     "metric": "storage_free_pct",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 30,
+       "score": 5.0
+      },
+      {
+       "min": 20,
+       "score": 4.5
+      },
+      {
+       "min": 15,
+       "score": 4.0
+      },
+      {
+       "min": 10,
+       "score": 3.0
+      },
+      {
+       "min": 5,
+       "score": 2.0
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "Lots of space, and plenty of it free."
+    },
+    {
+     "min": 3.8,
+     "text": "Comfortable space for apps, photos and videos."
+    },
+    {
+     "min": 3.0,
+     "text": "Enough space, but keep an eye on it."
+    },
+    {
+     "min": 2.0,
+     "text": "Tight on space. You will need to clear things out."
+    },
+    {
+     "min": 0.0,
+     "text": "Very little space left."
+    }
+   ]
+  },
+  "screen": {
+   "rules": [
+    {
+     "metric": "ppi",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 500,
+       "score": 5.0
+      },
+      {
+       "min": 430,
+       "score": 4.6
+      },
+      {
+       "min": 380,
+       "score": 4.2
+      },
+      {
+       "min": 330,
+       "score": 3.6
+      },
+      {
+       "min": 280,
+       "score": 3.0
+      },
+      {
+       "min": 230,
+       "score": 2.4
+      },
+      {
+       "min": 200,
+       "score": 1.8
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    },
+    {
+     "metric": "refresh_hz",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 144,
+       "score": 5.0
+      },
+      {
+       "min": 120,
+       "score": 4.5
+      },
+      {
+       "min": 90,
+       "score": 3.8
+      },
+      {
+       "min": 75,
+       "score": 3.2
+      },
+      {
+       "min": 60,
+       "score": 2.6
+      },
+      {
+       "min": 0,
+       "score": 1.5
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "A sharp, smooth screen. Text is crisp and scrolling looks fluid."
+    },
+    {
+     "min": 3.8,
+     "text": "A good screen: sharp enough, and smooth when scrolling."
+    },
+    {
+     "min": 3.0,
+     "text": "An ordinary screen. Fine to look at, nothing special."
+    },
+    {
+     "min": 2.2,
+     "text": "A basic screen. Text is less sharp and scrolling less smooth."
+    },
+    {
+     "min": 0.0,
+     "text": "A low-quality screen by today's standards."
+    }
+   ]
+  },
+  "battery": {
+   "rules": [
+    {
+     "metric": "battery_health",
+     "weight": 2,
+     "better": "high",
+     "bands": [
+      {
+       "min": 95,
+       "score": 5.0
+      },
+      {
+       "min": 85,
+       "score": 4.5
+      },
+      {
+       "min": 70,
+       "score": 4.0
+      },
+      {
+       "min": 55,
+       "score": 3.2
+      },
+      {
+       "min": 40,
+       "score": 2.5
+      },
+      {
+       "min": 20,
+       "score": 1.5
+      },
+      {
+       "min": 0,
+       "score": 0.8
+      }
+     ]
+    },
+    {
+     "metric": "battery_temp_c",
+     "weight": 1,
+     "better": "low",
+     "bands": [
+      {
+       "max": 33,
+       "score": 5.0
+      },
+      {
+       "max": 36,
+       "score": 4.5
+      },
+      {
+       "max": 40,
+       "score": 3.5
+      },
+      {
+       "max": 43,
+       "score": 2.5
+      },
+      {
+       "max": 100,
+       "score": 1.5
+      }
+     ]
+    },
+    {
+     "metric": "battery_cycles",
+     "weight": 1,
+     "better": "low",
+     "bands": [
+      {
+       "max": 100,
+       "score": 5.0
+      },
+      {
+       "max": 300,
+       "score": 4.5
+      },
+      {
+       "max": 500,
+       "score": 3.8
+      },
+      {
+       "max": 800,
+       "score": 3.0
+      },
+      {
+       "max": 1200,
+       "score": 2.2
+      },
+      {
+       "max": 100000,
+       "score": 1.5
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "Battery looks healthy and is running at a good temperature."
+    },
+    {
+     "min": 3.8,
+     "text": "Battery is in decent shape."
+    },
+    {
+     "min": 3.0,
+     "text": "Battery is average. It may not last as long as when the phone was new."
+    },
+    {
+     "min": 2.2,
+     "text": "Battery health is poor. Expect shorter use between charges."
+    },
+    {
+     "min": 0.0,
+     "text": "Battery health is very poor. A replacement is worth considering."
+    }
+   ]
+  },
+  "cameras": {
+   "rules": [
+    {
+     "metric": "camera_max_mp",
+     "weight": 2,
+     "better": "high",
+     "bands": [
+      {
+       "min": 100,
+       "score": 5.0
+      },
+      {
+       "min": 50,
+       "score": 4.5
+      },
+      {
+       "min": 48,
+       "score": 4.2
+      },
+      {
+       "min": 32,
+       "score": 3.6
+      },
+      {
+       "min": 16,
+       "score": 3.0
+      },
+      {
+       "min": 12,
+       "score": 2.6
+      },
+      {
+       "min": 8,
+       "score": 2.0
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    },
+    {
+     "metric": "camera_count",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 5,
+       "score": 5.0
+      },
+      {
+       "min": 4,
+       "score": 4.5
+      },
+      {
+       "min": 3,
+       "score": 4.0
+      },
+      {
+       "min": 2,
+       "score": 3.2
+      },
+      {
+       "min": 1,
+       "score": 2.5
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "A strong camera setup with several lenses and high resolution."
+    },
+    {
+     "min": 3.8,
+     "text": "A good camera setup for everyday photos."
+    },
+    {
+     "min": 3.0,
+     "text": "An average camera. Fine in good light, weaker at night."
+    },
+    {
+     "min": 2.0,
+     "text": "A basic camera. Best for quick snapshots."
+    },
+    {
+     "min": 0.0,
+     "text": "A very basic camera."
+    }
+   ]
+  },
+  "sensors": {
+   "rules": [
+    {
+     "metric": "sensor_count",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 30,
+       "score": 5.0
+      },
+      {
+       "min": 24,
+       "score": 4.5
+      },
+      {
+       "min": 18,
+       "score": 4.0
+      },
+      {
+       "min": 14,
+       "score": 3.5
+      },
+      {
+       "min": 10,
+       "score": 3.0
+      },
+      {
+       "min": 6,
+       "score": 2.0
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.3,
+     "text": "A full set of sensors: navigation, fitness and gestures all work well."
+    },
+    {
+     "min": 3.5,
+     "text": "Most common sensors are here."
+    },
+    {
+     "min": 2.8,
+     "text": "A basic set of sensors."
+    },
+    {
+     "min": 0.0,
+     "text": "Very few sensors."
+    }
+   ]
+  },
+  "network": {
+   "rules": [
+    {
+     "metric": "wifi_standard",
+     "weight": 1.5,
+     "better": "high",
+     "bands": [
+      {
+       "min": 7,
+       "score": 5.0
+      },
+      {
+       "min": 6,
+       "score": 4.5
+      },
+      {
+       "min": 5,
+       "score": 4.0
+      },
+      {
+       "min": 4,
+       "score": 3.0
+      },
+      {
+       "min": 1,
+       "score": 2.0
+      },
+      {
+       "min": 0,
+       "score": 1.5
+      }
+     ]
+    },
+    {
+     "metric": "mobile_gen",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 5,
+       "score": 5.0
+      },
+      {
+       "min": 4,
+       "score": 4.0
+      },
+      {
+       "min": 3,
+       "score": 2.5
+      },
+      {
+       "min": 2,
+       "score": 1.5
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "Fast, modern connection: the latest Wi-Fi and a fast mobile network."
+    },
+    {
+     "min": 3.8,
+     "text": "Good connection speed on both Wi-Fi and mobile."
+    },
+    {
+     "min": 3.0,
+     "text": "Everyday connection speed. Fine for browsing and video."
+    },
+    {
+     "min": 2.0,
+     "text": "Older connection standards. Slower downloads."
+    },
+    {
+     "min": 0.0,
+     "text": "Slow, old connection."
+    }
+   ]
+  },
+  "software": {
+   "rules": [
+    {
+     "metric": "android_api",
+     "weight": 1.5,
+     "better": "high",
+     "bands": [
+      {
+       "min": 35,
+       "score": 5.0
+      },
+      {
+       "min": 34,
+       "score": 4.7
+      },
+      {
+       "min": 33,
+       "score": 4.3
+      },
+      {
+       "min": 32,
+       "score": 3.8
+      },
+      {
+       "min": 31,
+       "score": 3.4
+      },
+      {
+       "min": 30,
+       "score": 3.0
+      },
+      {
+       "min": 29,
+       "score": 2.6
+      },
+      {
+       "min": 28,
+       "score": 2.2
+      },
+      {
+       "min": 26,
+       "score": 1.8
+      },
+      {
+       "min": 24,
+       "score": 1.4
+      },
+      {
+       "min": 0,
+       "score": 1.0
+      }
+     ]
+    },
+    {
+     "metric": "patch_age_days",
+     "weight": 2,
+     "better": "low",
+     "bands": [
+      {
+       "max": 60,
+       "score": 5.0
+      },
+      {
+       "max": 120,
+       "score": 4.5
+      },
+      {
+       "max": 180,
+       "score": 4.0
+      },
+      {
+       "max": 270,
+       "score": 3.4
+      },
+      {
+       "max": 400,
+       "score": 2.8
+      },
+      {
+       "max": 600,
+       "score": 2.2
+      },
+      {
+       "max": 900,
+       "score": 1.6
+      },
+      {
+       "max": 100000,
+       "score": 1.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "Recent Android with a fresh security patch."
+    },
+    {
+     "min": 3.8,
+     "text": "Reasonably up to date."
+    },
+    {
+     "min": 3.0,
+     "text": "Getting behind on updates. The security patch is a few months old."
+    },
+    {
+     "min": 2.0,
+     "text": "Out of date. Security updates have stopped or are very old."
+    },
+    {
+     "min": 0.0,
+     "text": "Very out of date."
+    }
+   ]
+  },
+  "thermal": {
+   "rules": [
+    {
+     "metric": "thermal_status",
+     "weight": 1,
+     "better": "low",
+     "bands": [
+      {
+       "max": 0,
+       "score": 5.0
+      },
+      {
+       "max": 1,
+       "score": 4.5
+      },
+      {
+       "max": 2,
+       "score": 4.0
+      },
+      {
+       "max": 3,
+       "score": 3.0
+      },
+      {
+       "max": 4,
+       "score": 2.0
+      },
+      {
+       "max": 6,
+       "score": 1.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "Running cool. Nothing is being held back."
+    },
+    {
+     "min": 3.5,
+     "text": "Warm, but not enough to slow the phone down."
+    },
+    {
+     "min": 2.5,
+     "text": "Getting hot. Games and heavy apps may slow down."
+    },
+    {
+     "min": 0.0,
+     "text": "Running hot. The phone is slowing itself down to protect the battery."
+    }
+   ]
+  },
+  "input": {
+   "rules": [
+    {
+     "metric": "touch_points",
+     "weight": 1,
+     "better": "high",
+     "bands": [
+      {
+       "min": 5,
+       "score": 5.0
+      },
+      {
+       "min": 2,
+       "score": 3.5
+      },
+      {
+       "min": 1,
+       "score": 2.0
+      }
+     ]
+    }
+   ],
+   "verdicts": [
+    {
+     "min": 4.5,
+     "text": "The screen follows five or more fingers at once."
+    },
+    {
+     "min": 3.0,
+     "text": "The screen follows two fingers at once."
+    },
+    {
+     "min": 0.0,
+     "text": "Only single-finger touch is reported."
+    }
+   ]
+  }
+ },
+ "weights": {
+  "processor": 3,
+  "graphics": 1.5,
+  "memory": 2,
+  "storage": 1.5,
+  "screen": 2.5,
+  "battery": 2,
+  "cameras": 1.5,
+  "sensors": 0.5,
+  "network": 1,
+  "software": 1.5,
+  "thermal": 0.5,
+  "input": 0.5
+ },
+ "overall": {
+  "verdicts": [
+   {
+    "min": 4.6,
+    "text": "An excellent phone by today's standards."
+   },
+   {
+    "min": 4.0,
+    "text": "A good phone that holds up well."
+   },
+   {
+    "min": 3.3,
+    "text": "A solid phone with some weaker parts."
+   },
+   {
+    "min": 2.6,
+    "text": "An ageing phone. Expect compromises."
+   },
+   {
+    "min": 1.8,
+    "text": "An old phone. It will feel slow and limited."
+   },
+   {
+    "min": 0.0,
+    "text": "Well behind current phones."
+   }
+  ]
+ },
+ "models": [],
+ "models_about": "Optional comparison list: one entry per phone model, with the score that model is typically given. The app only compares a phone when its own model is listed here; it never falls back to a different phone. Empty means no comparison data yet."
+}
