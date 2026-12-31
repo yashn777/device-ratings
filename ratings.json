@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 3,
- "updated": "2026-12-27",
+ "version": 6,
+ "updated": "2026-12-31",
  "about": "Star scores for Phone Report. Each section is scored from measurements taken on the phone itself, using the bands below. Processor stars come from the chip's published AnTuTu 11 score compared with the fastest chip on the list.",
  "soc": {
   "topScore": 5228014,
@@ -653,7 +653,7 @@
     "label": "Dimensity 1080",
     "names": [
      "dimensity 1080",
-     "mt6855"
+     "mt6877v"
     ],
     "score": 1.8
    },
@@ -751,7 +751,9 @@
     "label": "Dimensity 7020",
     "names": [
      "dimensity 7020",
-     "mt6835"
+     "mt6855",
+     "mt6855v",
+     "mt6855v/aza"
     ],
     "score": 1.2
    },
@@ -766,7 +768,11 @@
    {
     "label": "Dimensity 6300",
     "names": [
-     "dimensity 6300"
+     "dimensity 6300",
+     "mt6835",
+     "mt6835t",
+     "mt6835v",
+     "mt6835v/tzb"
     ],
     "score": 1.1
    },
@@ -804,8 +810,7 @@
    {
     "label": "Helio G85",
     "names": [
-     "helio g85",
-     "mt6769"
+     "helio g85"
     ],
     "score": 0.6
    },
@@ -813,7 +818,10 @@
     "label": "Helio G80",
     "names": [
      "helio g80",
-     "mt6769v"
+     "mt6769",
+     "mt6769t",
+     "mt6769v",
+     "mt6769v/cu"
     ],
     "score": 0.6
    },
@@ -972,6 +980,17 @@
     ],
     "score": 0.4
    }
+  ],
+  "names_only": [
+   {
+    "label": "Snapdragon 435",
+    "names": [
+     "snapdragon 435",
+     "msm8940",
+     "msm8940"
+    ],
+    "note": "Named only: this table carries no published score for this chip, so the app shows the name and gives the processor card no stars rather than a made-up middle."
+   }
   ]
  },
  "sections": {
@@ -1019,6 +1038,10 @@
   },
   "graphics": {
    "rules": [
+    {
+     "metric": "soc",
+     "weight": 3
+    },
     {
      "metric": "gles",
      "weight": 2,
@@ -1940,5 +1963,207 @@
   ]
  },
  "models": [],
- "models_about": "Optional comparison list: one entry per phone model, with the score that model is typically given. The app only compares a phone when its own model is listed here; it never falls back to a different phone. Empty means no comparison data yet."
+ "models_about": "Optional comparison list: one entry per phone model, with the score that model is typically given. The app only compares a phone when its own model is listed here; it never falls back to a different phone. Empty means no comparison data yet.",
+ "specs": {
+  "about": "Published figures for the phones this app is used on, so a row Android does not publish can state the maker's own figure and say where it came from. An entry carries only fields that were checked against a published spec sheet; a model with no entry gets no figure at all, never a guess.",
+  "source": "published spec sheets (GSMArena phone pages), fetched 28 Dec 2026",
+  "by_model": {
+   "I2304": {
+    "name": "iQOO Neo 9 Pro",
+    "battery_mah": 5160,
+    "battery_type": "Li-Po",
+    "charge_w": 120,
+    "charge_note": "50 percent in 11 minutes",
+    "size_mm": "163.5 x 75.7 x 8.0 mm",
+    "weight_g": 190,
+    "body": "glass front, plastic back and frame",
+    "screen_in": 6.78,
+    "sim_slots": 2,
+    "cameras": "50 MP main + 8 MP ultra wide on the back, 16 MP on the front",
+    "camera_mp_max": 50,
+    "video_back": "8K at 30 fps",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "fingerprint reader under the display",
+    "source": "gsmarena.com/vivo_iqoo_neo9_pro-12819.php",
+    "panel_type": "LTPO AMOLED, 144Hz",
+    "ram_type": "LPDDR5X",
+    "storage_type": "UFS 4.0",
+    "bluetooth": "5.3",
+    "wifi": "Wi-Fi 802.11 a/b/g/n/ac/6/7",
+    "source_extra": "RAM type and storage type: devicespecifications.com/en/model/26535f36"
+   },
+   "I2302": {
+    "name": "iQOO Z9 5G",
+    "battery_mah": 5000,
+    "battery_type": "Li-Ion",
+    "charge_w": 44,
+    "charge_note": "50 percent in 30 minutes",
+    "size_mm": "163.2 x 75.8 x 7.8 mm",
+    "weight_g": 188,
+    "body": "glass front, plastic back and frame",
+    "screen_in": 6.67,
+    "sim_slots": 2,
+    "cameras": "50 MP main on the back, 16 MP on the front",
+    "camera_mp_max": 50,
+    "video_back": "4K at 30 fps",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "fingerprint reader under the display",
+    "source": "gsmarena.com/vivo_iqoo_z9-12865.php",
+    "panel_type": "AMOLED, 120Hz",
+    "ram_type": "LPDDR4X",
+    "storage_type": "UFS 2.2",
+    "bluetooth": "5.3",
+    "wifi": "Wi-Fi 802.11 a/b/g/n/ac/6",
+    "source_extra": "RAM type and storage type: devicespecifications.com/en/model/0d4f5f60"
+   },
+   "I2404": {
+    "name": "iQOO Z10x",
+    "battery_mah": 6500,
+    "battery_type": "Li-Ion",
+    "charge_w": 44,
+    "size_mm": "165.7 x 76.3 x 8.1 mm",
+    "weight_g": 204,
+    "body": "glass front, plastic back and frame",
+    "screen_in": 6.72,
+    "sim_slots": 2,
+    "cameras": "50 MP main on the back, 8 MP on the front",
+    "camera_mp_max": 50,
+    "video_back": "4K",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "fingerprint reader on the side",
+    "source": "gsmarena.com/vivo_iqoo_z10x_5g-13773.php",
+    "panel_type": "IPS LCD, 120Hz",
+    "ram_type": "LPDDR4X",
+    "storage_type": "UFS 3.1",
+    "bluetooth": "5.4",
+    "wifi": "Wi-Fi 802.11 a/b/g/n/ac/6",
+    "source_extra": "RAM type and storage type: devicespecifications.com/en/model/292b6304"
+   },
+   "CPH2781": {
+    "name": "Oppo F31 5G",
+    "battery_mah": 7000,
+    "battery_type": "silicon-carbon Li-Ion",
+    "charge_w": 80,
+    "charge_note": "33 W PPS",
+    "size_mm": "158.2 x 75 x 8.0 mm",
+    "weight_g": 185,
+    "body": "glass front, plastic back and frame",
+    "screen_in": 6.57,
+    "sim_slots": 2,
+    "cameras": "50 MP main on the back, 16 MP on the front",
+    "camera_mp_max": 50,
+    "video_back": "1080p at 60 fps",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "fingerprint reader under the display",
+    "source": "gsmarena.com/oppo_f31_5g-14248.php",
+    "panel_type": "AMOLED, 120Hz",
+    "ram_type": "LPDDR4X",
+    "storage_type": "UFS 2.2",
+    "bluetooth": "5.4",
+    "wifi": "Wi-Fi 802.11 a/b/g/n/ac",
+    "source_extra": "RAM type and storage type: devicespecifications.com/en/model/518f64fd"
+   },
+   "RMX3231": {
+    "name": "realme narzo 50i",
+    "aliases": [
+     "RMX3235"
+    ],
+    "battery_mah": 5000,
+    "charge_w": 10,
+    "size_mm": "165.2 x 76.4 x 8.9 mm",
+    "weight_g": 195,
+    "screen_in": 6.5,
+    "sim_slots": 2,
+    "cameras": "8 MP on the back, 5 MP on the front",
+    "camera_mp_max": 8,
+    "video_back": "1080p at 30 fps",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "no fingerprint reader in the published spec",
+    "code_note": "the published spec sheet lists RMX3235 for this model; this phone reports RMX3231",
+    "source": "gsmarena.com/realme_narzo_50i-11123.php",
+    "panel_type": "IPS LCD",
+    "ram_type": "LPDDR4X",
+    "bluetooth": "4.2",
+    "wifi": "Wi-Fi 802.11 b/g/n",
+    "source_extra": "RAM type: devicespecifications.com/en/model/055a5789. The storage standard is not on any published sheet checked, so it is left out rather than guessed."
+   },
+   "M2010J19SI": {
+    "name": "Redmi 9 Power",
+    "aliases": [
+     "M2010J19SL"
+    ],
+    "battery_mah": 6000,
+    "battery_type": "Li-Po",
+    "charge_w": 18,
+    "size_mm": "162.3 x 77.3 x 9.6 mm",
+    "weight_g": 198,
+    "screen_in": 6.53,
+    "sim_slots": 2,
+    "cameras": "48 MP main + 8 MP ultra wide + 2 MP macro + depth on the back, 8 MP on the front",
+    "camera_mp_max": 48,
+    "video_back": "1080p at 30 fps",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "fingerprint reader on the side",
+    "source": "gsmarena.com/xiaomi_redmi_9_power-10616.php",
+    "panel_type": "IPS LCD",
+    "ram_type": "LPDDR4X",
+    "storage_type": "UFS 2.1 on the 64 GB model, UFS 2.2 on the 128 GB",
+    "bluetooth": "5.0",
+    "wifi": "Wi-Fi 802.11 a/b/g/n/ac",
+    "source_extra": "RAM type and storage type: devicespecifications.com/en/model/57125536"
+   },
+   "M2004J19C": {
+    "name": "Redmi 9 Prime",
+    "aliases": [
+     "M2004J19PI"
+    ],
+    "battery_mah": 5020,
+    "battery_type": "Li-Po",
+    "charge_w": 18,
+    "size_mm": "163.3 x 77 x 9.1 mm",
+    "weight_g": 198,
+    "body": "glass front (Gorilla Glass 3), plastic back and frame",
+    "screen_in": 6.53,
+    "sim_slots": 2,
+    "cameras": "13 MP main + 8 MP ultra wide + 5 MP macro + depth on the back, 8 MP on the front",
+    "camera_mp_max": 13,
+    "video_back": "1080p at 30 fps",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "fingerprint reader on the back",
+    "code_note": "the published spec sheet lists M2004J19PI for the Redmi 9 Prime; this phone reports M2004J19C, which is the global Redmi 9 code",
+    "source": "gsmarena.com/xiaomi_redmi_9_prime-10353.php",
+    "panel_type": "IPS LCD",
+    "ram_type": "LPDDR4X",
+    "storage_type": "eMMC 5.1",
+    "bluetooth": "5.0",
+    "wifi": "Wi-Fi 802.11 a/b/g/n/ac",
+    "source_extra": "RAM type and storage type: devicespecifications.com/en/model/28cf53d3 (the Redmi 9 sheet, which is the same body as the Prime)"
+   },
+   "MDI6S": {
+    "name": "Redmi Y1",
+    "aliases": [
+     "Redmi Y1",
+     "Redmi Note 5A"
+    ],
+    "battery_mah": 3080,
+    "battery_type": "Li-Ion",
+    "size_mm": "153 x 76.2 x 7.7 mm",
+    "weight_g": 153,
+    "screen_in": 5.5,
+    "sim_slots": 2,
+    "cameras": "13 MP on the back, 16 MP on the front",
+    "camera_mp_max": 13,
+    "video_back": "1080p at 30 fps",
+    "video_front": "1080p at 30 fps",
+    "biometrics": "fingerprint reader on the back",
+    "source": "gsmarena.com/xiaomi_redmi_y1_(note_5a)-8753.php",
+    "panel_type": "IPS LCD",
+    "ram_type": "LPDDR3",
+    "storage_type": "eMMC",
+    "bluetooth": "4.2",
+    "wifi": "Wi-Fi 802.11 b/g/n",
+    "source_extra": "RAM type and storage type: devicespecifications.com/en/model/c19046b5"
+   }
+  }
+ }
 }
