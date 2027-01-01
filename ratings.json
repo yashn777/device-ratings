@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "version": 6,
- "updated": "2026-12-31",
+ "version": 7,
+ "updated": "2027-01-01",
  "about": "Star scores for Phone Report. Each section is scored from measurements taken on the phone itself, using the bands below. Processor stars come from the chip's published AnTuTu 11 score compared with the fastest chip on the list.",
  "soc": {
   "topScore": 5228014,
@@ -1970,6 +1970,7 @@
   "by_model": {
    "I2304": {
     "name": "iQOO Neo 9 Pro",
+    "fm_radio": "no",
     "battery_mah": 5160,
     "battery_type": "Li-Po",
     "charge_w": 120,
@@ -1994,6 +1995,7 @@
    },
    "I2302": {
     "name": "iQOO Z9 5G",
+    "fm_radio": "no",
     "battery_mah": 5000,
     "battery_type": "Li-Ion",
     "charge_w": 44,
@@ -2018,6 +2020,7 @@
    },
    "I2404": {
     "name": "iQOO Z10x",
+    "fm_radio": "no",
     "battery_mah": 6500,
     "battery_type": "Li-Ion",
     "charge_w": 44,
@@ -2089,6 +2092,7 @@
    },
    "M2010J19SI": {
     "name": "Redmi 9 Power",
+    "fm_radio": "yes",
     "aliases": [
      "M2010J19SL"
     ],
@@ -2114,6 +2118,7 @@
    },
    "M2004J19C": {
     "name": "Redmi 9 Prime",
+    "fm_radio": "yes",
     "aliases": [
      "M2004J19PI"
     ],
@@ -2141,6 +2146,7 @@
    },
    "MDI6S": {
     "name": "Redmi Y1",
+    "fm_radio": "yes",
     "aliases": [
      "Redmi Y1",
      "Redmi Note 5A"
