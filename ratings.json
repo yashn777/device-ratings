@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 8,
+ "version": 9,
  "updated": "2027-01-02",
  "about": "Star scores for Phone Report. Each section is scored from measurements taken on the phone itself, using the bands below. Processor stars come from the chip's published AnTuTu 11 score compared with the fastest chip on the list.",
  "soc": {
@@ -1970,9 +1970,6 @@
   "by_model": {
    "I2304": {
     "name": "iQOO Neo 9 Pro",
-    "nfc": "yes",
-    "bluetooth_le": "yes",
-    "usb_host": "yes",
     "infrared": "yes",
     "fm_radio": "no",
     "battery_mah": 5160,
@@ -1999,9 +1996,6 @@
    },
    "I2302": {
     "name": "iQOO Z9 5G",
-    "nfc": "no",
-    "bluetooth_le": "yes",
-    "usb_host": "yes",
     "fm_radio": "no",
     "battery_mah": 5000,
     "battery_type": "Li-Ion",
@@ -2027,9 +2021,6 @@
    },
    "I2404": {
     "name": "iQOO Z10x",
-    "nfc": "no",
-    "bluetooth_le": "yes",
-    "usb_host": "yes",
     "infrared": "yes",
     "fm_radio": "no",
     "battery_mah": 6500,
@@ -2055,9 +2046,6 @@
    },
    "CPH2781": {
     "name": "Oppo F31 5G",
-    "nfc": "no",
-    "bluetooth_le": "yes",
-    "usb_host": "yes",
     "battery_mah": 7000,
     "battery_type": "silicon-carbon Li-Ion",
     "charge_w": 80,
@@ -2082,8 +2070,6 @@
    },
    "RMX3231": {
     "name": "realme narzo 50i",
-    "nfc": "no",
-    "usb_host": "yes",
     "aliases": [
      "RMX3235"
     ],
@@ -2108,9 +2094,6 @@
    },
    "M2010J19SI": {
     "name": "Redmi 9 Power",
-    "nfc": "no",
-    "bluetooth_le": "yes",
-    "usb_host": "yes",
     "infrared": "yes",
     "fm_radio": "yes",
     "aliases": [
@@ -2138,9 +2121,6 @@
    },
    "M2004J19C": {
     "name": "Redmi 9 Prime",
-    "nfc": "no",
-    "bluetooth_le": "yes",
-    "usb_host": "yes",
     "infrared": "yes",
     "fm_radio": "yes",
     "aliases": [
@@ -2170,8 +2150,6 @@
    },
    "MDI6S": {
     "name": "Redmi Y1",
-    "nfc": "no",
-    "bluetooth_le": "yes",
     "infrared": "yes",
     "fm_radio": "yes",
     "aliases": [
