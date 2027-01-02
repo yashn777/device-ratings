@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 12,
+ "version": 13,
  "updated": "2027-01-02",
  "about": "Star scores for Phone Report. Each section is scored from measurements taken on the phone itself, using the bands below. Processor stars come from the chip's published AnTuTu 11 score compared with the fastest chip on the list.",
  "soc": {
@@ -2099,6 +2099,7 @@
     "bands_4g_tdd": "2600 (B38), 2300 (B40), 2500 (B41)",
     "bands_4g_fdd": "2100 (B1), 1800 (B3), 900 (B8), 850 (B5)",
     "bands_source": "91mobiles.com/realme-narzo-50i-price-in-india",
+    "5g": "no",
     "aliases": [
      "RMX3235"
     ],
@@ -2126,6 +2127,7 @@
     "bands_4g_tdd": "2300 (B40), 2500 (B41)",
     "bands_4g_fdd": "2100 (B1), 1800 (B3), 900 (B8), 850 (B5)",
     "bands_source": "91mobiles.com/xiaomi-redmi-9-power-price-in-india",
+    "5g": "no",
     "fm_radio": "yes",
     "aliases": [
      "M2010J19SL"
@@ -2155,6 +2157,7 @@
     "bands_4g_tdd": "2300 (B40), 2500 (B41)",
     "bands_4g_fdd": "2100 (B1), 1800 (B3), 900 (B8), 850 (B5)",
     "bands_source": "91mobiles.com/xiaomi-redmi-9-prime-price-in-india",
+    "5g": "no",
     "fm_radio": "yes",
     "aliases": [
      "M2004J19PI"
@@ -2186,6 +2189,7 @@
     "bands_4g_tdd": "2300 (B40), 2500 (B41)",
     "bands_4g_fdd": "2100 (B1), 1800 (B3), 850 (B5)",
     "bands_source": "91mobiles.com/xiaomi-redmi-y1-price-in-india",
+    "5g": "no",
     "fm_radio": "yes",
     "aliases": [
      "Redmi Y1",
